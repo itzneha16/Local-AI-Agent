@@ -1,0 +1,24 @@
+# Ignore virtual environments
+venv/
+.env/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.so
+
+# Logs and temp files
+*.log
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Python environment configs
+*.egg-info/
+dist/
+build/
+
+# Chrome Langchain DB
+chrome_langchain_db/
